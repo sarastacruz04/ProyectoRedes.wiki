@@ -2,8 +2,9 @@
 
 **Asignatura:** Redes y Comunicación de datos  
 **Semestre:** 2026-1  
-**Empresa:** SurConnect IT Solutions
-## Integrantes
+**Empresa:** SurConnect IT Solutions  
+
+**Integrantes**
 * Sara Santacruz Corredor
 * Diego Gomez Papagayo
 * Maikol Smit Gutierrez Bello
