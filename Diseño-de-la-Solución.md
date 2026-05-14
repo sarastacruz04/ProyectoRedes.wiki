@@ -3,7 +3,7 @@
 **Dominio corporativo:**  
 sdmc.net
 
-## 1.2 Descripcion de zonas de seguridad  
+## Descripcion de zonas de seguridad  
 * Zona WAN / Internet: conexion al ISP. Representa la red externa no confiable. El firewall aplica NAT para ocultar el espacio de direccionamiento interno.  
 * Zona LAN (172.16.0.0/18): red interna donde operan los equipos de los empleados. Acceso a Internet filtrado por proxy transparente. Todos los equipos se autentican contra Active Directory.  
 * Zona Servidores Internos (172.16.64.0/24): aloja los servidores que NO deben ser accesibles directamente desde Internet. Acceso permitido solo desde la LAN y el firewall para administración.  
