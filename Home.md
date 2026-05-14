@@ -40,7 +40,9 @@
 - [Resultados y Análisis Final](Resultados-y-Análisis-Final)  
 
 ### Información del Proyecto  
-
+- [Uso de Inteligencia Artificial](Uso-de-Inteligencia-Artificial)  
+- [Conclusiones y Referencias]] (Conclusiones-y-Referencias)  
+- [Roles del Equipo](Roles-del-Equipo)  
 
 
 
