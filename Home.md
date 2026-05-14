@@ -1,8 +1,6 @@
 # Diseño e implementación de una Red Empresarial
 
-# hola
-## hola
-### hola
+**Asignatura: ** * Redes y Comunicación de datos
 ## Integrantes
 * Sara Santacruz Corredor
 * Diego Gomez Papagayo
