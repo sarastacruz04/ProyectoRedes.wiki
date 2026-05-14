@@ -6,3 +6,5 @@ El Gerente de TI ha identificado los siguientes problemas:
 * El acceso a Internet de los empleados no está restringido ni filtrado, exponiendo a la organización a contenido inapropiado y a amenazas provenientes de la web.  
 * La administración remota de servidores no está controlada, permitiendo el uso de herramientas no autorizadas que representan vectores de ataque.  
 * Los empleados no tienen acceso a un portal web corporativo interno que centralice la información y los servicios de la empresa.  
+
+Sara, Diego, Maikol y Camilo, nos dedicaremos a diseñar, proponer e implementar la solución de infraestructura de red que resuelva estos problemas, presentando los resultados al Gerente de TI en la fecha establecida.
