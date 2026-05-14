@@ -14,4 +14,7 @@
 ## Contenido del proyecto ##  
 
 ### Introduccion
-- [Introducción](Introducción)
+- [Introducción](Introducción)  
+
+### Diseño de la Solución
+- [Diseño de la Solución](Descripción de zonas y estrategia )
