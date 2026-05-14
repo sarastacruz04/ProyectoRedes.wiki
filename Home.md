@@ -32,10 +32,13 @@
 - [Servidores Adicionales](Servicio-extra-como-DHCP)  
 - [Exportación y Respaldo de Configuraciones](Exportación-y-Respaldo-de-Configuraciones)  
 
-### Análisis y Resultados
+### Análisis y Resultados  
 - [Validación y Pruebas](Prueba-de-que-todo-funciona)  
 - [Escenario de Falla](Análisis-de-qué-pasa-si-algo-falla)  
-- [Resultados y Análisis Final]
+- [Resultados y Análisis Final](Resultados-y-Análisis-Final)  
+
+### Información del Proyecto  
+
 
 
 
