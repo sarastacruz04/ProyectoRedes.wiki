@@ -41,7 +41,7 @@
 
 ### Información del Proyecto  
 - [Uso de Inteligencia Artificial](Uso-de-Inteligencia-Artificial)  
-- [Conclusiones y Referencias]] (Conclusiones-y-Referencias)  
+- [Conclusiones y Referencias](Conclusiones-y-Referencias)  
 - [Roles del Equipo](Roles-del-Equipo)  
 
 
