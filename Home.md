@@ -1,8 +1,8 @@
 # Diseño e implementación de una Red Empresarial
 
-* **Asignatura:** Redes y Comunicación de datos
-* **Semestre:** 2026-1
-* **Empresa:** SurConnect IT Solutions
+**Asignatura:** Redes y Comunicación de datos  
+**Semestre:** 2026-1  
+**Empresa:** SurConnect IT Solutions
 ## Integrantes
 * Sara Santacruz Corredor
 * Diego Gomez Papagayo
